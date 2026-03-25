@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  background: #0b0b1a;
+  color: #fff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Override wallet adapter button styles to match Jupiter theme */
+.wallet-adapter-button {
+  border-radius: 12px !important;
+}
+
+.wallet-adapter-modal-wrapper {
+  background: #131324 !important;
+  border: 1px solid rgba(255, 255, 255, 0.06) !important;
+  border-radius: 16px !important;
+}
+
+.wallet-adapter-modal-button-close {
+  background: #1d1e35 !important;
+}
+
+.wallet-adapter-modal-list li button {
+  border-radius: 12px !important;
+  background: #0b0b1a !important;
+}
+
+.wallet-adapter-modal-list li button:hover {
+  background: #1d1e35 !important;
+}
